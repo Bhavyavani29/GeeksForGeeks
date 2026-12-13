@@ -1,0 +1,7 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/finding-position2223/1?source=explore">Position with Repeated Even Selection</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p class="PDq2pG_selectionAnchorContainer" data-start="144" data-end="355"><span style="font-size: 14pt;">Some people are standing in a queue at positions 1 to <strong>n</strong>. In each round, people at even positions are selected to form a new queue. The same process is repeated on the new queue until only one person remains. </span><span style="font-size: 14pt;">Find the original position of the person who remains.</span></p><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><span style="font-size: 18px;"><strong>Input</strong>: n = 5
+<strong>Output:</strong>&nbsp;4&nbsp;
+<strong>Explanation</strong>: </span><span style="font-size: 14pt;">The selected positions are 2, 4, and then 4.
+</span></pre><pre><span style="font-size: 18px;"><strong>Input: </strong>n = 9
+<strong>Output:&nbsp;</strong>8
+<strong>Explanation</strong>: The selected positions are 2, 4, 6, 8, then 4, 8, and finally 8. </span>
+</pre></div><p><span style=font-size:18px><strong>Company Tags : </strong><br><code>Amazon</code>&nbsp;<br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Mathematics</code>&nbsp;
